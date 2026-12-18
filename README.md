@@ -14,6 +14,13 @@ I build agents on OpenAI and Anthropic Claude models, connect them to security t
 
 `Python` · `OpenAI` · `Anthropic Claude` · `Claude Code` · `MCP` · `Gemma` · `Qwen` · `SOAR / SIEM` · `CrowdStrike` · `SentinelOne` · `Microsoft Defender` · `Nessus` · `Burp Suite` · `Nmap`
 
+#### Bios & résumé
+
+- 📄 [Résumé](resume.md) ([PDF](resume.pdf))
+- ✍️ [Bios](bios.md): one-liner, short, medium and long versions
+- 🧰 [Freelance profile](freelance-profile.md): services, overviews and fixed-scope offers
+- 📚 [Security writing](https://github.com/scottrmyers/security-writing): articles and practical guides
+
 #### Elsewhere
 
 - 🌐 [scottrmyers.com](https://scottrmyers.com): portfolio, résumé and booking
