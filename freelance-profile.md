@@ -30,7 +30,7 @@ Most recently I was Lead SOC Engineer at a managed security provider covering 5,
 
 **Why work with me**
 - Practitioner, not just theorist: I've run SOCs, led incident response and built the tools myself
-- Plain-English (or Spanish) explanations of what matters and why. I've taught in a cyber training bootcamp and mentored cybersecurity students
+- Plain-English (or Spanish) explanations of what matters and why. I've taught in Forge Institute's Cyber Training Bootcamp and mentored Thinkful cybersecurity students
 - Backed by my own firm, dFensive: vCISO leadership, AI and cybersecurity automation, and an independent security news site
 - Fixed-scope projects or ongoing support, with clear deliverables
 
