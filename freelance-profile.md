@@ -19,7 +19,7 @@ AI Automation & Cybersecurity Engineer | LLM Agents, SOC, Pen Testing
 
 I build AI workflows that make security teams faster, backed by nearly 30 years of hands-on cybersecurity. For the past two years my focus has been AI: agents built on OpenAI and Anthropic Claude models, connected to security tools through the Model Context Protocol (MCP), alongside locally run models.
 
-Most recently I was Lead SOC Engineer at a managed security provider covering 5,000+ endpoints for 50+ clients. There I built an LLM-based threat-hunting agent that cut daily hunting effort by about 70%, from three analysts at 4–5 hours a day to two analysts at 2 hours. I also piloted an AI alert-triage agent, and through my firm, dFensive, I built an AI attack-surface analysis tool for client assessments. Before that, I secured environments at JPMorgan Chase, Nationwide, Bank Hapoalim, Medical Mutual of Ohio and the City of New Orleans.
+Most recently I was Lead SOC Engineer at a managed security provider covering 5,000+ endpoints for 50+ clients. There I built an LLM-based threat-hunting agent that cut daily hunting effort by about 70%, from three analysts at 4–5 hours a day to two analysts at 2 hours. I also piloted an AI alert-triage agent, and through my firm, dFensive, I built an AI attack-surface analysis tool for client assessments. Before that, I secured environments in global banking, insurance, healthcare and city government.
 
 **How I can help**
 - **AI agents & workflow automation:** LLM agents with OpenAI and Anthropic Claude, Claude Code and MCP integrations, locally run models when data should stay in-house, Python automation, human-in-the-loop review steps
@@ -30,7 +30,7 @@ Most recently I was Lead SOC Engineer at a managed security provider covering 5,
 
 **Why work with me**
 - Practitioner, not just theorist: I've run SOCs, led incident response and built the tools myself
-- Plain-English (or Spanish) explanations of what matters and why. I've taught in Forge Institute's Cyber Training Bootcamp and mentored Thinkful cybersecurity students
+- Plain-English (or Spanish) explanations of what matters and why. I've taught in a cyber training bootcamp and mentored cybersecurity students
 - Backed by my own firm, dFensive: vCISO leadership, AI and cybersecurity automation, and an independent security news site
 - Fixed-scope projects or ongoing support, with clear deliverables
 
